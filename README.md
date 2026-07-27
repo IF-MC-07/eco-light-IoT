@@ -48,7 +48,7 @@ The dashboard provides:
 
 # 🏗 System Architecture
 
-![Architecture](docs/images/system-architecture.jpg)
+![Architecture](docs/images/arsitektus-sistem.jpeg)
 
 The system consists of three layers:
 
@@ -76,7 +76,7 @@ The system consists of three layers:
 
 # ⚡ Hardware Wiring
 
-![Hardware](docs/images/hardware-wiring.jpg)
+![Hardware](docs/images/wiring-diagram.jpeg)
 
 Main hardware:
 
