@@ -2,12 +2,12 @@
 #define CONFIG_H
 
 // --- WiFi Settings ---
-#define WIFI_SSID "Sherina"
-#define WIFI_PASS "16november2003"
+#define WIFI_SSID ""
+#define WIFI_PASS ""
 #define WIFI_TIMEOUT_MS 15000
 
 // --- MQTT Settings ---
-#define MQTT_BROKER "192.168.1.3"
+#define MQTT_BROKER ""
 #define MQTT_PORT 1883
 
 #define ROOM_ID "ROM-1464452b"
