@@ -48,7 +48,7 @@ The dashboard provides:
 
 # 🏗 System Architecture
 
-![Architecture](docs/images/arsitektus-sistem.jpeg)
+![Architecture](docs/images/arsitektur-sistem.jpeg)
 
 The system consists of three layers:
 
@@ -150,8 +150,8 @@ src/
 docs/
     images/
         dashboard.png
-        system-architecture.jpg
-        hardware-wiring.jpg
+        arsitektur-sistem.jpeg
+        wiring-diagram.jpeg
 
 README.md
 platformio.ini
@@ -264,7 +264,7 @@ Current implementation supports
 
 # 👩‍💻 My Contributions
 
-### Ruth Yohana Manurung
+![### Ruth Yohana Manurung](docs/images/fotodiri.png)
 
 - ESP32 Firmware Development
 
