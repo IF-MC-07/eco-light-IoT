@@ -1,0 +1,7 @@
+﻿no,perintah,command,suhu,waktu_kirim,ack_firmware,latensi_ms,AC_merespons_(isi_dari_video:Y/T),catatan
+1,ON,ON,24,17:28:16.221,ACK,1224,,
+2,OFF,OFF,24,17:28:25.460,ACK,494,,
+3,ON,ON,24,17:28:33.956,ACK,191,,
+4,OFF,OFF,24,17:28:42.148,ACK,496,,
+5,ON,ON,24,17:28:50.645,ACK,398,,
+6,OFF,OFF,24,17:28:59.139,ACK,202,,
